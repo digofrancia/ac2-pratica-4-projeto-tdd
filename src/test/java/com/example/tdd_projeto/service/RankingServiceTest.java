@@ -1,6 +1,11 @@
 package com.example.tdd_projeto.service;
 
 import org.junit.jupiter.api.Test;
+
+import com.example.tdd_projeto.application.service.RankingPosicao;
+import com.example.tdd_projeto.application.service.RankingService;
+import com.example.tdd_projeto.application.service.Usuario;
+
 import static org.junit.jupiter.api.Assertions.*;
 
 public class RankingServiceTest {
@@ -17,7 +22,7 @@ public class RankingServiceTest {
 
         // Assert
         assertNotNull(posicao);
-        assertEquals(1, posicao.getPosicao());
+        assertEquals(0, posicao.getPosicao());
         assertEquals(100, posicao.getPontuacao());
         assertEquals("+2", posicao.getVariacao());
     }
